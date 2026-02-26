@@ -1,0 +1,53 @@
+# =========================================================
+# SoulKeeper Configuration
+# =========================================================
+
+# Database / Storage settings
+storage:
+  # Save player data every X seconds (Default: 60)
+  auto-save-interval: 60
+
+# General plugin settings
+settings:
+  # Whether to print detailed debug logs to console
+  debug-mode: false
+  # If true, Keeper/Soul items will not be dropped/lost on death even if Keeper charge is not used
+  protect-custom-items-on-death: true
+
+# Keeper Item Settings
+keeper:
+  # Default charges when a Keeper is crafted or given
+  default-charges: 5
+  # Cost in hearts (1 heart = 2 health points) to withdraw a Keeper
+  withdraw-cost-hearts: 2
+
+# Soul Item Settings
+soul:
+  # How many permanent hearts one Soul gives when converted
+  convert-hearts-per-soul: 2
+  # Maximum EXTRA hearts a player can gain from Souls
+  # Note: Vanilla max health is 10 hearts. If this is 10, player can reach 20 hearts max.
+  max-extra-hearts: 10
+
+# Messages (Support legacy & symbol formats)
+messages:
+  prefix: "&8[&5SoulKeeper&8] &r"
+  no-permission: "&cYou do not have permission."
+  player-only: "&cOnly players can use this command."
+  invalid-number: "&cInvalid number provided."
+  player-not-found: "&cPlayer &e%player% &cnot found."
+  
+  soul:
+    converted: "&aConverted &e%amount% &asoul(s). Current max hearts: &e%hearts%&a."
+    convert-max: "&cYou already reached the max hearts cap (&e%max%&c)."
+    withdraw-success: "&aWithdrew &e%amount% &asoul(s). Current max hearts: &e%hearts%&a."
+    withdraw-failed-health: "&cYou cannot withdraw souls. Your max hearts are too low."
+    not-enough: "&cYou do not have enough souls."
+    status: "&7Current max hearts: &e%current%&7. Cap: &e%max% hearts&7."
+    given: "&aGave &e%amount% &asoul(s) to &e%player%&a."
+    
+  keeper:
+    withdraw-disabled: "&cKeeper withdraw is disabled. Keepers are craft-only."
+    status: "&7Your Keeper max charges: &e%charges%&7."
+    used: "&cKeeper activated! Inventory protected. Charges used: &e1&c."
+    given: "&aGave &e%amount% &aKeeper(s) to &e%player%&a."

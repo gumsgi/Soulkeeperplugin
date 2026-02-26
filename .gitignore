@@ -1,0 +1,10 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+SoulKeeper_FullCode.txt
+.mvn/
+mvnw
+mvnw.cmd
